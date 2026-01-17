@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Coverage
+.coverage
+.coveragerc
+
+# IDE
+.idea/
+.vscode/
+
+# Approval Tests temp
+.approval_tests_temp/
+
+# pytest
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Symlinks (generated)
+order_approval.py
